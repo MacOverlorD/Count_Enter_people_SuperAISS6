@@ -1,0 +1,21 @@
+{
+  "door_line": [[160, 420], [1080, 420]],
+  "inside_point": [620, 680],
+  "outside_point": [620, 220],
+  "stabilization": true,
+  "stabilization_mode": "orb",
+  "stabilization_points": [],
+  "stabilization_radius": 110,
+  "stabilization_max_features": 1200,
+  "stabilization_min_matches": 10,
+  "confidence": 0.35,
+  "min_box_area": 900,
+  "max_lost_age": 30,
+  "event_cooldown_frames": 20,
+  "door_roi_margin": 70,
+  "door_roi_endpoint_margin": 35,
+  "confirmation_frames": 3,
+  "confirmation_distance": 25,
+  "confirmation_timeout_frames": 45,
+  "trail_length": 18
+}

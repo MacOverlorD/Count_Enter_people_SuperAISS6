@@ -1,0 +1,97 @@
+{
+  "door_line": [
+    [
+      269,
+      803
+    ],
+    [
+      903,
+      709
+    ]
+  ],
+  "inside_point": [
+    558,
+    723
+  ],
+  "outside_point": [
+    670,
+    796
+  ],
+  "stabilization": true,
+  "stabilization_mode": "orb",
+  "stabilization_points": [
+    [
+      94,
+      234
+    ],
+    [
+      165,
+      248
+    ],
+    [
+      162,
+      340
+    ],
+    [
+      89,
+      343
+    ],
+    [
+      379,
+      177
+    ],
+    [
+      425,
+      177
+    ],
+    [
+      420,
+      285
+    ],
+    [
+      374,
+      286
+    ],
+    [
+      473,
+      267
+    ],
+    [
+      532,
+      251
+    ],
+    [
+      898,
+      306
+    ],
+    [
+      937,
+      308
+    ],
+    [
+      886,
+      545
+    ],
+    [
+      917,
+      542
+    ],
+    [
+      459,
+      582
+    ]
+  ],
+  "stabilization_radius": 110,
+  "stabilization_max_features": 1200,
+  "stabilization_min_matches": 10,
+  "confidence": 0.35,
+  "min_box_area": 900,
+  "max_lost_age": 30,
+  "event_cooldown_frames": 20,
+  "door_roi_margin": 70,
+  "door_roi_endpoint_margin": 35,
+  "confirmation_frames": 2,
+  "confirmation_distance": 10,
+  "confirmation_timeout_frames": 45,
+  "trail_length": 18
+}
