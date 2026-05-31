@@ -44,13 +44,7 @@ ByteTrack ติดตามแต่ละบุคคลข้ามเฟร�
 
 ## Setup
 
-เปิด PowerShell แล้วเข้าไปยังโฟลเดอร์โปรเจกต์:
-
-```powershell
-cd "C:\Users\acer\Documents\Codex\2026-05-31\files-mentioned-by-the-user-entrance"
-```
-
-แนะนำให้สร้าง virtual environment:
+เปิด PowerShell แล้วเข้าไปยังโฟลเดอร์โปรเจกต์ แนะนำให้สร้าง virtual environment:
 
 ```powershell
 python -m venv .venv
